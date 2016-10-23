@@ -1,4 +1,4 @@
-> "O excesso de abundância de informação pode fazer do cidadão um ser muito mais ignorante. Eu explico. Acho que as possibilidades tecnológicas para desenvolver a massificação da informação têm sido muito rápidas. No entanto, o cidadão não dispõe dos elementos e da formação adequados para saber escolher e seleccionar, o que leva a que ande perdido nessa selva. Precisamente, nesse desnível é onde se dá a instrumentalização em prejuízo do indivíduo e, portanto, a desinformação."^[José Saramago, in 'La Jornada (2004)']
+> "O excesso de abundância de informação pode fazer do cidadão um ser muito mais ignorante. Eu explico. Acho que as possibilidades tecnológicas para desenvolver a massificação da informação têm sido muito rápidas. No entanto, o cidadão não dispõe dos elementos e da formação adequados para saber escolher e seleccionar, o que leva a que ande perdido nessa selva. Precisamente, nesse desnível é onde se dá a instrumentalização em prejuízo do indivíduo e, portanto, a desinformação."[José Saramago, in 'La Jornada (2004)']
 
 ## Resumo
 
